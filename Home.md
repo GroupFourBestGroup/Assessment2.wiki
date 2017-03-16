@@ -1,6 +1,6 @@
-Welcome to the Assessment2 wiki!
+# Welcome to the Assessment2 wiki!
 
-Categories<br>
+### Categories<br>
  * Bugs - https://github.com/miloyip/rapidjson/issues?q=is%3Aissue+is%3Aopen+label%3Abug
  * Enhancements - https://github.com/miloyip/rapidjson/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement
 

@@ -15,6 +15,7 @@ Scrum Master
  * Week 5 - 
  * Week 6 -
 
+***
 ### Sprint 1
  
 #### Daily Scrum 1
@@ -29,28 +30,31 @@ Scrum Master
 
 #### Sprint 1 Review
 
+***
 ### Sprint 2
 #### Daily Scrum 1
 #### Daily Scrum 2
 #### Sprint 2 Review
-
+***
 ### Sprint 3
 #### Daily Scrum 3
 #### Daily Scrum 4
 #### Sprint 3 Review
-
+***
 ### Sprint 4
 #### Daily Scrum 5
 #### Daily Scrum 6
 #### Sprint 4 Review
 
+***
+
 ### Sprint 5
 #### Daily Scrum 7
 #### Daily Scrum 8
 #### Sprint 5 Review
-
+***
 ### Sprint 6
 #### Daily Scrum 9
 #### Daily Scrum 10
 #### Sprint 6 Review
-
+***

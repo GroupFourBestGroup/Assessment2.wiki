@@ -1,4 +1,4 @@
-## Sprints Overview
+## Project Overview (Editor: Kat)
 
  * Research into projects carried out; rapidjson selected. 
  * Roles set – programmers: Marc and Kat, testers: Adam, David and Daryl, designers: Chelsey and Ryan. 1st sprint scrum master: Kat. 
@@ -16,45 +16,46 @@ Scrum Master
  * Week 6 -
 
 ***
-### Sprint 1
+### Sprint 1 [20.03.2017] (SM: Kat)
  
-#### Daily Scrum 1
+#### Daily Scrum 1 (Editor: )
+
  
 
-#### Daily Scrum 2
+#### Daily Scrum 2 (Editor: Kat)
  * Programmers – issues 849 and any other progress on issues selected for this sprint.
  * Testers – testing story for 849 and other rapidjson issues.
  * Designers – UML and use cases for listed enhancements within the system.
  * Current blockers – understanding the code, understanding role requirements. Discuss overlapping roles with John Murray in future/via email? 
  * Carry on work on assigned issues outside of class. Converse with ‘partners’ via Slack and update story points/issue cards on Trello. Report completed issues so the burndown chart can be updated. 
 
-#### Sprint 1 Review
+#### Sprint 1 Review (Editor: )
 
 ***
-### Sprint 2
-#### Daily Scrum 1
-#### Daily Scrum 2
-#### Sprint 2 Review
+### Sprint 2 [27.03.2017] (SM: )
+#### Daily Scrum 1 (Editor: )
+#### Daily Scrum 2 (Editor: )
+#### Sprint 2 Review (Editor: )
 ***
-### Sprint 3
-#### Daily Scrum 3
-#### Daily Scrum 4
-#### Sprint 3 Review
+### Sprint 3  [03.04.2017] (SM: )
+#### Daily Scrum 3 (Editor: )
+#### Daily Scrum 4 (Editor: )
+#### Sprint 3 Review (Editor: )
 ***
-### Sprint 4
-#### Daily Scrum 5
-#### Daily Scrum 6
-#### Sprint 4 Review
+### Sprint 4 [10.04.2017] (SM: )
+#### Daily Scrum 5 (Editor: )
+#### Daily Scrum 6 (Editor: )
+#### Sprint 4 Review (Editor: )
 
 ***
 
-### Sprint 5
-#### Daily Scrum 7
-#### Daily Scrum 8
-#### Sprint 5 Review
+### Sprint 5 [17.04.2017] (SM: )
+#### Daily Scrum 7 (Editor: )
+#### Daily Scrum 8 (Editor: )
+#### Sprint 5 Review (Editor: )
 ***
-### Sprint 6
-#### Daily Scrum 9
-#### Daily Scrum 10
-#### Sprint 6 Review
+### Sprint 6  [24.04.2017] (SM: )
+#### Daily Scrum 9 (Editor: )
+#### Daily Scrum 10 (Editor: )
+#### Sprint 6 Review (Editor: )
 ***

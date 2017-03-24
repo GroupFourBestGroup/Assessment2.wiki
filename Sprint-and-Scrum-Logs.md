@@ -7,7 +7,10 @@
  * Rough burn chart created. Story point system 100 points = approx. 1 hour worth of work. Story points assigned to issues on Trello. 
  * Sprints – 1 week long, can extend to 2 weeks in case of schedule slip. 6x1 week sprints or 3x2 week sprints.
 
-Scrum Master
+(extended edit: Marc)<br>
+It was discussed briefly, that since the group entered into the project at a midpoint (Established and fully functional product, with bugs and extensibility requests as github issues) it would be best if issues were selected that could be started on by all role-groups (design, test, dev). These should merge into correct workflow from Iteration 2-3 so that the process flow passes from one roe to the next as expected.
+<br><br>
+**Scrum Master**
  * Week 1 - Kat
  * Week 2 - 
  * Week 3 - 
@@ -18,8 +21,8 @@ Scrum Master
 ***
 ### Sprint 1 [20.03.2017] (SM: Kat)
  
-#### Daily Scrum 1 (Editor: )
-
+#### Daily Scrum 1 (Editor: Marc)
+##### This session was used for sprint overview (Issue selection and organisation)
  
 
 #### Daily Scrum 2 (Editor: Kat)

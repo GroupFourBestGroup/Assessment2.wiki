@@ -64,9 +64,12 @@ It was discussed briefly, that since the group entered into the project at a mid
  * Blocks
      * Ongoing unfamiliarity with a complex codebase. 
  * Blocks Fixed
-     * No specified Product Owner <br>(Marc has arbitrarily taken ownership until objections are logged).
-     * Testers are currently uncoordinated (In an attempt top stop Daryl stealing all the work, he has been given delegation responsibilities )
-     * Lack of current iteration markers in trello.(Fixed, also better trello working practice improved overall workflow understanding cross team)
+     * No specified Product Owner <br>
+_**(Marc has arbitrarily taken ownership until objections are logged)**_
+     * Testers are currently uncoordinated <br>
+_**(In an attempt to stop Daryl stealing all the work for himself, he has been given delegation responsibilities by the current overlord)**_
+     * Lack of current iteration markers in trello. <br>
+_**(Fixed, also better trello working practice improved overall workflow understanding cross team)**_
 #### Sprint 2 Review (Editor: )
 ***
 ### Sprint 3  [03.04.2017] (SM: )

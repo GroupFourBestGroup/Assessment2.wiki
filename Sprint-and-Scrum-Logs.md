@@ -12,7 +12,7 @@ It was discussed briefly, that since the group entered into the project at a mid
 <br><br>
 **Scrum Master**
  * Week 1 - Kat
- * Week 2 - 
+ * Week 2 - Marc
  * Week 3 - 
  * Week 4 - 
  * Week 5 - 
@@ -35,9 +35,38 @@ It was discussed briefly, that since the group entered into the project at a mid
 #### Sprint 1 Review (Editor: )
 
 ***
-### Sprint 2 [27.03.2017] (SM: )
-#### Daily Scrum 1 (Editor: )
-#### Daily Scrum 2 (Editor: )
+### Sprint 2 [27.03.2017] (SM: Marc)
+#### Daily Scrum 1 (Editor: Marc)
+ * Programmers 
+     * Done: Issue #849. 
+     * Todo: Issues #798 #825 #852
+ * Testers
+     * Done: Test Case for #849. 
+     * Todo: Test Fix for #849.
+ * Designers
+     * Done: #810, #671. 
+     * Todo #836.
+ * Blocks
+     * Ongoing unfamiliarity with a complex codebase. 
+     * No specified Product Owner.
+     * Testers are currently uncoordinated
+     * Lack of current iteration markers in trello.
+#### Daily Scrum 2 (Editor: Marc)
+ * Programmers 
+     * Done: ( ). 
+     * Todo: Issues #798 #825 #852
+ * Testers
+     * Done: Test Fix for #849. 
+     * Todo: Test Cases for #798, #825, #852
+ * Designers
+     * Done: ( ). 
+     * Todo #836.
+ * Blocks
+     * Ongoing unfamiliarity with a complex codebase. 
+ * Blocks Fixed
+     * No specified Product Owner <br>(Marc has arbitrarily taken ownership until objections are logged).
+     * Testers are currently uncoordinated (In an attempt top stop Daryl stealing all the work, he has been given delegation responsibilities )
+     * Lack of current iteration markers in trello.(Fixed, also better trello working practice improved overall workflow understanding cross team)
 #### Sprint 2 Review (Editor: )
 ***
 ### Sprint 3  [03.04.2017] (SM: )

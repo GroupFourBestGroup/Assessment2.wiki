@@ -1,6 +1,7 @@
 #Proposed Sprint Schedule
 
 ### Monday
+ * Determine SM for current week (if not pre-determined)
  * Sprint Review (20-30 mins)
  * Decide on next tasks (15 mins)
  * Daily Scrum (15 mins)

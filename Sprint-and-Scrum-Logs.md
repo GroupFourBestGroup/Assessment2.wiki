@@ -13,7 +13,7 @@ It was discussed briefly, that since the group entered into the project at a mid
 **Scrum Master**
  * Week 1 - Kat
  * Week 2 - Marc
- * Week 3 - 
+ * Week 3 - Ryan
  * Week 4 - 
  * Week 5 - 
  * Week 6 -
@@ -72,10 +72,10 @@ _**(In an attempt to stop Daryl stealing all the work for himself, he has been g
 _**(Fixed, also better trello working practice improved overall workflow understanding cross team)**_
 #### Sprint 2 Review (Editor: )
 ***
-### Sprint 3  [03.04.2017] (SM: )
-#### Daily Scrum 3 (Editor: )
-#### Daily Scrum 4 (Editor: )
-#### Sprint 3 Review (Editor: )
+### Sprint 3  [03.04.2017] (SM: Ryan)
+#### Daily Scrum 3 (Editor: Ryan)
+#### Daily Scrum 4 (Editor: Ryan)
+#### Sprint 3 Review (Editor: Ryan)
 ***
 ### Sprint 4 [10.04.2017] (SM: )
 #### Daily Scrum 5 (Editor: )

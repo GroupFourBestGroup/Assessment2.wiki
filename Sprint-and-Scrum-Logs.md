@@ -74,15 +74,19 @@ _**(Fixed, also better trello working practice improved overall workflow underst
 ***
 ### Sprint 3  [03.04.2017] (SM: Ryan)
 #### Daily Scrum 3 (Editor: Ryan)
+
 #NOTE: Internet access was down during the day of the sprint, severely hindering progress, also one of the testers (David) was absent due to health issues.
+
 #####Designers:
 What has been done: Completed task given last week and uploaded the designs.
-What is being done today: Look at task that needs doing and assign tasks to each other, create UML graphs.
+What is being done today: Look at tasks that needs doing and assign tasks to each other, create UML graphs.
 What is to be done during the week: Continue with the above.
+
 #####Programmers:
 What has been done: Looked into error no.798 in a paired programming format.
 What is being done today: Re-reading the code to better understand it, continue with working on solutions for the previous tasks.
 What is to be done during the week: Continue working on the task, if the task is completed begin work on a new task.
+
 #####Testers:
 What has been done: Everything they were tasked with doing.
 What is being done today: Nothing, as the aforementioned lack of internet access means they cannot access the program to formulate tests.

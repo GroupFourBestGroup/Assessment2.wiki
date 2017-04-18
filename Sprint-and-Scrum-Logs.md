@@ -83,9 +83,9 @@ What is being done today: Look at tasks that needs doing and assign tasks to eac
 What is to be done during the week: Continue with the above.
 
 ##### Programmers:
-What has been done: Looked into error #798 in a paired programming format.
-What is being done today: Re-reading the code to better understand it, continue with working on solutions for the previous tasks.
-What is to be done during the week: Continue working on the task, if the task is completed begin work on a new task.
+What has been done: Issue #798 shelved due to potential complexity of a fix. Issue #917 fixed and documented on issue page on GitHub. 
+What is being done today: Re-reading the code to better understand it, continue with working on solutions for other tasks.
+What is to be done during the week: Continue working on other tasks, if the task is completed begin work on a new task.
 
 ##### Testers:
 What has been done: Everything they were tasked with doing.

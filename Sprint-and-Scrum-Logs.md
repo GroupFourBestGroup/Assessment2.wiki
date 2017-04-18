@@ -75,7 +75,7 @@ _**(Fixed, also better trello working practice improved overall workflow underst
 ### Sprint 3  [03.04.2017] (SM: Ryan)
 #### Daily Scrum 3 (Editor: Ryan)
 
-# NOTE: Internet access was down during the day of the sprint, severely hindering progress, also one of the testers (David) was absent due to health issues.
+#### NOTE: Internet access was down during the day of the sprint, severely hindering progress, also one of the testers (David) was absent due to health issues.
 
 ##### Designers:
 What has been done: Completed task given last week and uploaded the designs.

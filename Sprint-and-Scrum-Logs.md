@@ -1,3 +1,12 @@
+## Project Members
+Katriona Angel
+Adam Ashford
+Marc Chapman
+David Calloway
+Dary Conway
+Chelsey Cox
+Ryan Wooton
+
 ## Project Overview (Editor: Kat)
 
  * Research into projects carried out; rapidjson selected. 
